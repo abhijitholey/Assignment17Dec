@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Login Validation</title>
+</head>
+
+<body>
+
+<h2>Login Form</h2>
+
+<input type="text" id="username" placeholder="Username"><br><br>
+<input type="password" id="password" placeholder="Password"><br><br>
+
+<button onclick="validateLogin()">Login</button>
+
+<p id="error" style="color: red;"></p>
+
+<script>
+    function validateLogin() {
+        let user = document.getElementById("username").value;
+        let pass = document.getElementById("password").value;
+        let errorMsg = document.getElementById("error");
+
+        if (user === "" || pass === "") {
+            errorMsg.innerText = "All fields are required";
+        } 
+        else if (pass.length < 6) {
+            errorMsg.innerText = "Password must be at least 6 characters";
+        } 
+        else {
+            errorMsg.innerText = "Login Successful";
+            errorMsg.style.color = "green";
+        }
+    }
+</script>
+
+</body>
+</html>

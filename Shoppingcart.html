@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Shopping Cart</title>
+</head>
+
+<body>
+
+<h2>Shopping Cart</h2>
+
+<p>Price per item: 500rs</p>
+
+<input type="number" id="qty" placeholder="Enter quantity" oninput="calculateTotal()">
+
+<p>Total Price: <span id="total">0</span></p>
+
+<script>
+    function calculateTotal() {
+        let price = 500;
+        let quantity = document.getElementById("qty").value;
+        let total = price * quantity;
+
+        document.getElementById("total").innerText = total;
+    }
+</script>
+
+</body>
+</html>
